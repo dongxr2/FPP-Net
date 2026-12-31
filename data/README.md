@@ -1,3 +1,5 @@
+> **Legacy 1024-bin workflow.** See the [2048-bin guide](../revision_2048/README.md) for the revised model, data and results.
+
 # Derived datasets and original measurements
 
 This project constructs **evaluation tasks** from public measurements. KAIST-XM and CEITEC-XL are not newly acquired datasets.
