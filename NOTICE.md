@@ -19,3 +19,7 @@ Changes in this project: three SubSys1 currents selected; complete 1710-sample w
 The original sources list [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) (checked 2026-11-08). Attribute the original creators, link the license, and identify these modifications when sharing the derived data. No endorsement by KAIST, CEITEC, the original creators, or their institutions is implied. Source rights metadata are recorded in `data/sources/licenses.json`.
 
 The draft manuscript and data are not covered by the software MIT grant. No manuscript DOI or publication status is asserted here.
+
+## 2048-bin revision
+
+The two 2048-bin feature bundles are derivative data under the same [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) attribution terms as their respective sources above. Original waveforms are excluded. For the fixed evaluation windows we removed the channel mean, applied a Hann window, formed an interpolated 2048-bin power spectrum, divided by its window-wide mean and stored scaled, clipped log power and a local residual for training. The residual is used to form the second training view. Only the log-power channels are used at inference. Record indices, labels and speed summaries follow the source manifests and frozen splits. Predictions, reference tables and the current-line audit are derived research outputs. Cite the source datasets, the accompanying study and the software revision used in your analysis.
