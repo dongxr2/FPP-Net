@@ -1,3 +1,5 @@
+> **Legacy 1024-bin workflow.** See the [2048-bin guide](../revision_2048/README.md) for the revised model, data and results.
+
 # Packaging validation — 2026-11-08
 
 The portable repository was executed on the local Python3.11 environment, independently of the historical research-module import chain.

@@ -1,3 +1,5 @@
+> **Legacy 1024-bin workflow.** See the [2048-bin guide](../revision_2048/README.md) for the revised model, data and results.
+
 # Frozen protocol
 
 ## Partitioning
