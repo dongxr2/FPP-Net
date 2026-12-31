@@ -1,0 +1,18 @@
+[
+  {
+    "filename": "kaist-xm-grid2048.zip",
+    "bytes": 163866498,
+    "sha256": "a8ff96a7fe73c6ed97b29de7852aa36740c29aeae50bf3e8fc3680695e7a5f9d",
+    "array": "data2048/kaist_grid2048.npy",
+    "array_sha256": "02744a41af2ba95a977538186f7c6592d6416c67e12c21411771fbbb593894c6",
+    "array_bytes": 176947328
+  },
+  {
+    "filename": "ceitec-xl-grid2048.zip",
+    "bytes": 300787801,
+    "sha256": "a4665c30499f828c7b335b86b647611e56d085444daf88d0b7a826955f6b4b03",
+    "array": "data2048/ceitec_grid2048.npy",
+    "array_sha256": "1e975f2460de11c11ee40477befb52f3b6b25844a32fa40dbeff03609e15f460",
+    "array_bytes": 330154112
+  }
+]

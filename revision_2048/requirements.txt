@@ -1,0 +1,5 @@
+# Tested on CPython 3.12.11 with CPU inference.
+numpy==2.1.2
+scipy==1.16.2
+torch==2.8.0
+npTDMS==1.12.1
